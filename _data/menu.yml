@@ -2,13 +2,6 @@
 # https://github.com/riggraz/no-style-please#customize-the-menu
 
 entries:
-  - title: why this site?
-    entries:
-      - title: this is my personal portfolio.
-      - title: you can see how i write, which topics interest me, and how i connect design, data and cartography from an urban perspective.
-      - title: feel free to reach out to me!
-      - url: https://www.linkedin.com/in/bkgn/
-
   - title: my studies
     entries:
       - title: Urban Planning @ Technische Universität Berlin (2016 – 2020)
